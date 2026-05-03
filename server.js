@@ -6,7 +6,7 @@ app.use(express.json());
 
 
 const authRoutes = require('./routes/auth');
-app.use('/api/auth', authRoutes);
+app.use('/auth', authRoutes);
 
 
 mongoose.connect('mongodb://127.0.0.1:27017/biddi')
